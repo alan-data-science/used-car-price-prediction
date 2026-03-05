@@ -1,0 +1,11 @@
+Brand,Model,Year,Mileage,Engine Size,Fuel Type,Transmission,Price
+Toyota,Corolla,2018,50000,1.8,Petrol,Automatic,15000
+Honda,Civic,2017,60000,2.0,Petrol,Manual,16000
+Ford,Focus,2016,70000,1.5,Diesel,Automatic,14000
+BMW,3 Series,2015,80000,2.0,Diesel,Automatic,20000
+Audi,A4,2019,40000,2.0,Petrol,Automatic,22000
+Mercedes,C-Class,2020,30000,2.0,Diesel,Automatic,35000
+Hyundai,Elantra,2016,75000,1.8,Petrol,Manual,13000
+Chevrolet,Malibu,2018,60000,1.5,Petrol,Automatic,17000
+Nissan,Altima,2017,65000,2.5,Petrol,Automatic,18000
+Kia,Optima,2019,35000,2.0,Petrol,Automatic,21000
